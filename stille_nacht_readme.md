@@ -7,8 +7,7 @@
 [![Built with Three.js](https://img.shields.io/badge/Three.js-WebGL-0b1322?style=for-the-badge)](https://threejs.org/)
 [![Edition](https://img.shields.io/badge/1sec.Lab-Archive%20No.%2001-1e354d?style=for-the-badge)](#)
 
-<!-- 將你的截圖上傳至 repo 後，將檔名替換下方路徑即可顯示封面 -->
-![Schloss Neuschwanstein Stille Nacht](./preview.jpg)
+<img width="3840" height="2160" alt="preview" src="https://github.com/user-attachments/assets/c9658046-092e-4045-a98d-b883cfc540cb" />
 
 ---
 
