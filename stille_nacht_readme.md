@@ -8,7 +8,7 @@
 [![Edition](https://img.shields.io/badge/1sec.Lab-Archive%20No.%2001-1e354d?style=for-the-badge)](#)
 
 <!-- 將你的截圖上傳至 repo 後，將檔名替換下方路徑即可顯示封面 -->
-<!-- ![Schloss Neuschwanstein Stille Nacht](./preview.jpg) -->
+![Schloss Neuschwanstein Stille Nacht](./preview.jpg)
 
 ---
 
